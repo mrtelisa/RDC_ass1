@@ -2,7 +2,7 @@
 
 Static gravity compensation of a non-planar 2R robot, modelled in MATLAB/Simulink with **Simscape Multibody**: the joint torques that keep the robot still in a given configuration, with additional masses on the links and on the end-effector.
 
-> First assignment of the Robot Dynamics and Control course (2nd year, 2nd semester), MSc Robotics Engineering, University of Genoa.
+> First assignment of the Robot Dynamics and Control course (1st year, 2nd semester), MSc Robotics Engineering, University of Genoa.
 
 ## Content
 
